@@ -1,0 +1,75 @@
+{
+    "id":  "bumeran-1118681827",
+    "clave":  "id:1118681827",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/hornero-el-rincon-de-rafa-1118681827.html",
+                   "capturadoEn":  "2026-11-29T17:50:42+00:00"
+               },
+    "titulo":  "Hornero",
+    "empresa":  "EL RINCON DE RAFA",
+    "ubicacion":  "Lima - Santiago de Surco",
+    "ciudad":  "Santiago de Surco",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  2200,
+                    "max":  2400,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 2,200 - S/ 2,400",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Hornero Resumen del Puesto Buscamos un Hornero con experiencia y pasión por la cocina a la brasa para unirse a nuestro equipo. El candidato ideal tendrá habilidad en el manejo de hornos y un profundo conocimiento de las técnicas de cocción de pollo a la brasa. Responsabilidades Manejar y mantener el horno en óptimas condiciones. Preparar y cocinar pollo a la brasa siguiendo los estándares de calidad. Supervisar el proceso de cocción para asegurar un resultado perfecto. Colaborar con el equipo para garantizar la eficiencia en la cocina. Mantener la limpieza y el orden del área de trabajo. Requisitos Experiencia comprobable como hornero o en puestos similares de cocina. Conocimiento y habilidad en el manejo de hornos para cocción a la brasa. Pasión por la gastronomía y la calidad de los alimentos. Capacidad para trabajar en un entorno dinámico. Actitud proactiva y disposición para aprender. Habilidades de trabajo en equipo.",
+    "requisitos":  [
+                       "Experiencia comprobable como hornero o en puestos similares de cocina",
+                       "Conocimiento y habilidad en el manejo de hornos para cocción a la brasa",
+                       "Pasión por la gastronomía y la calidad de los alimentos",
+                       "Capacidad para trabajar en un entorno dinámico",
+                       "Actitud proactiva y disposición para aprender",
+                       "Habilidades de trabajo en equipo"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-11-28",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/hornero-el-rincon-de-rafa-1118681827.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/hornero-el-rincon-de-rafa-1118681827.html",
+    "descripcion_html":  "\u003cb\u003eHornero\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eBuscamos un \u003cb\u003eHornero\u003c/b\u003e con experiencia y pasión por la cocina a la brasa para unirse a nuestro equipo. El candidato ideal tendrá habilidad en el manejo de hornos y un profundo conocimiento de las técnicas de cocción de pollo a la brasa.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003eManejar y mantener el horno en óptimas condiciones.\u003c/li\u003e \u003cli\u003ePreparar y cocinar pollo a la brasa siguiendo los estándares de calidad.\u003c/li\u003e \u003cli\u003eSupervisar el proceso de cocción para asegurar un resultado perfecto.\u003c/li\u003e \u003cli\u003eColaborar con el equipo para garantizar la eficiencia en la cocina.\u003c/li\u003e \u003cli\u003eMantener la limpieza y el orden del área de trabajo.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eExperiencia comprobable como hornero o en puestos similares de cocina.\u003c/li\u003e \u003cli\u003eConocimiento y habilidad en el manejo de hornos para cocción a la brasa.\u003c/li\u003e \u003cli\u003ePasión por la gastronomía y la calidad de los alimentos.\u003c/li\u003e \u003cli\u003eCapacidad para trabajar en un entorno dinámico.\u003c/li\u003e \u003cli\u003eActitud proactiva y disposición para aprender.\u003c/li\u003e \u003cli\u003eHabilidades de trabajo en equipo.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "28/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
