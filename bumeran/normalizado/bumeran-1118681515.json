@@ -1,0 +1,78 @@
+{
+    "id":  "bumeran-1118681515",
+    "clave":  "id:1118681515",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/asistente-de-almacen-1118681515.html",
+                   "capturadoEn":  "2026-11-29T08:45:48+00:00"
+               },
+    "titulo":  "Asistente de almacén",
+    "empresa":  "Confidencial",
+    "ubicacion":  "Lima - San Juan De Lurigancho.",
+    "ciudad":  "San Juan De Lurigancho.",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "TEMPORARY",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "Requisitos: Técnico egresado en administración o afines. 1 año desempeñando funciones similares. Manejo de Kardex Excel a nivel intermedio Funciones Ejecutar verificaciones y conteos físicos de inventario en almacén central cuando sea requerido. Apoyar al personal del Almacén Central en las labores de Picking y Packing. Verificar que los despachos de materiales desde el Almacén Central a las obras se realicen según la documentación aprobada Apoyar puntualmente al almacenero de obra en sus funciones operativas cuando sea requerido por la jefatura Generar códigos de materiales en el ERP. Generar y tramitar solicitudes de requerimiento en el ERP y gestionar sus aprobaciones. Realizar el seguimiento al envío de los requerimientos de materiales por cada proyecto. Hacer seguimiento de fechas de entregas e ingreso inmediato al Kardex. Verificar que los requerimientos sean registrados por almacén en la lista oficial. Otras tareas que le asigne su Jefatura Inmediata. Beneficios: EPS al 65% Ingreso a planilla desde el primer día Grato ambiente laboral",
+    "requisitos":  [
+                       "Técnico egresado en administración o afines",
+                       "1 año desempeñando"
+                   ],
+    "funciones":  [
+                      "operativas cuando sea requerido por la jefatura",
+                      "Generar códigos de materiales en el ERP",
+                      "Generar y tramitar solicitudes de requerimiento en el ERP y gestionar sus aprobaciones",
+                      "Realizar el seguimiento al envío de los requerimientos de materiales por cada proyecto",
+                      "Hacer seguimiento de fechas de entregas e ingreso inmediato al Kardex",
+                      "Verificar que los requerimientos sean registrados por almacén en la lista oficial",
+                      "Otras tareas que le asigne su Jefatura Inmediata"
+                  ],
+    "beneficios":  [
+                       "EPS al 65%",
+                       "Ingreso a planilla desde el primer día",
+                       "Grato ambiente laboral"
+                   ],
+    "fecha_publicacion":  "2026-11-27",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/asistente-de-almacen-1118681515.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/asistente-de-almacen-1118681515.html",
+    "descripcion_html":  "\u003cp\u003e\u003cu\u003e\u003cstrong\u003eRequisitos:\u003c/strong\u003e\u003c/u\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eTécnico egresado en administración o afines.\u003c/li\u003e \u003cli\u003e1 año desempeñando funciones similares.\u003c/li\u003e \u003cli\u003eManejo de Kardex\u003c/li\u003e \u003cli\u003eExcel a nivel intermedio\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cu\u003e\u003cstrong\u003eFunciones\u003c/strong\u003e\u003c/u\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eEjecutar verificaciones y conteos físicos de inventario en almacén central cuando sea requerido.\u003c/li\u003e \u003cli\u003eApoyar al personal del Almacén Central en las labores de Picking y Packing.\u003c/li\u003e \u003cli\u003eVerificar que los despachos de materiales desde el Almacén Central a las obras se realicen según la documentación aprobada\u003c/li\u003e \u003cli\u003eApoyar puntualmente al almacenero de obra en sus funciones operativas cuando sea requerido por la jefatura\u003c/li\u003e \u003cli\u003eGenerar códigos de materiales en el ERP.\u003c/li\u003e \u003cli\u003eGenerar y tramitar solicitudes de requerimiento en el ERP y gestionar sus aprobaciones.\u003c/li\u003e \u003cli\u003eRealizar el seguimiento al envío de los requerimientos de materiales por cada proyecto.\u003c/li\u003e \u003cli\u003eHacer seguimiento de fechas de entregas e ingreso inmediato al Kardex.\u003c/li\u003e \u003cli\u003eVerificar que los requerimientos sean registrados por almacén en la lista oficial.\u003c/li\u003e \u003cli\u003eOtras tareas que le asigne su Jefatura Inmediata.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cu\u003e\u003cstrong\u003eBeneficios:\u003c/strong\u003e\u003c/u\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eEPS al 65%\u003c/li\u003e \u003cli\u003eIngreso a planilla desde el primer día\u003c/li\u003e \u003cli\u003eGrato ambiente laboral\u003c/li\u003e\u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "27/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
