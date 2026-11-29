@@ -1,0 +1,90 @@
+{
+    "id":  "bumeran-1118681528",
+    "clave":  "id:1118681528",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/fullstack-developer-senior-exp.-node-js-react-aws-universidad-tecnologica-del-peru-1118681528.html",
+                   "capturadoEn":  "2026-11-29T00:38:24+00:00"
+               },
+    "titulo":  "FULLSTACK DEVELOPER SENIOR (Exp. Node JS, React, AWS)",
+    "empresa":  "UNIVERSIDAD TECNOLOGICA DEL PERU",
+    "ubicacion":  "Lima",
+    "ciudad":  "Lima",
+    "region":  "Lima",
+    "modalidad":  "Híbrido",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "La Unidad Corporativa de la Universidad Tecnológica del Perú , que forma parte del Grupo Intercorp y es parte del ranking de las mejores empresas para trabajar en el Perú según Great Place to Work* , se encuentra en búsqueda del mejor talento, para ocupar la posición de “Fullstack Developer Senior” , a continuación, los detalles: ¿A quiénes buscamos? Bachiller en Ingeniería de Software, Ingeniería Informática o afines. Indispensable experiencia mayor a 6 años trabajando como desarrollador full stack. Indispensable experiencia mayor a 4 años como Full Stack con Node.js + React. Experiencia con AWS (Lambda, SQS, S3, RDS). Experiencia con integraciones SOAP y sistemas enterprise. Experiencia con PostgreSQL avanzado (queries complejas, tuning), arquitectura de microservicios en producción, Docker y CI/CD pipelines. Indispensable experiencia en Pre-procesadores de CSS (Sass), GIT CLI, CSS3. Indispensable manejo de React con Typescript (minina 1 año). Indispensable conocimiento de patrones de diseño de software. Deseable conocimiento en principios de programación SOLID, arquitectura hexagonal , TailwindCSS. Conocimiento profundo de lenguajes de programación front end como HTML5, CSS, JS, Javascript ES5 y ES6. Conocimiento profundo en el uso de frameworks frontend y backend como React, NodeJS, express, Nestjs. Conocimiento de Base de datos SQL (Postgres, MySQL, o similares). Haber trabajado con servicios en la nube (AWS, Azure o Google Cloud). Desarrollo en NodeJS y TypeScript. Deseable experiencia de APIS Rest y BBDD PostgreSQL , CI/CD (incluyendo Shell Scripting). Experiencia en Context api, React Hooks, React router, Custom hooks, React hook form, React query, Styled components, Promesas, Async/Await, Arrow Functions, Clases, Manejo de Websockets a nivel cliente, Progressive Web Apps (PWA). Muy valorable experiencia en Swagger, Jest y OWASP. Habituado/a a trabajar con GitHub. ¿Qué funciones realizarías? Diseña y desarrolla interfaces de usuario atractivas y funcionales utilizando tecnologías Web. Asegura que las interfaces sean compatibles con diversos navegadores y dispositivos, con el objetivo de mejorar la satisfacción del usuario. Construcción de librerías / código reusable. Asegurar la factibilidad técnica de diseños UX/UI. Desarrolla componentes, procedimientos y lógica de negocio. Diseña y mantiene bases de datos, incluyendo la creación del modelo de datos, creación de esquemas, consultas y gestión de datos. Desarrolla internamente e integra APIs de terceros y servicios externos en las aplicaciones para extender su funcionalidad y mejorar la interoperabilidad. Implementa prácticas de seguridad en el desarrollo de software, incluyendo la protección contra vulnerabilidades y ataques. Optimiza el rendimiento de las aplicaciones web para garantizar tiempos de respuesta rápidos. Realiza pruebas unitarias y pruebas de integración para garantizar la calidad del código. Propone la tecnología necesaria para la implementación de los diferentes proyectos asociados al equipo. ¿En qué horario trabajarías? Lunes a viernes de 8:30 am a 6:30 pm. (Modalidad Híbrida) ¿Por qué unirte a la UTP? Atractivo salario: Reconocemos tu talento con una compensación por encima del mercado. Disfruta de todos los beneficios de ley que te corresponden por ingresar al corporativo, en planilla desde el primer día. Crecimiento profesional y capacitación constante: Desarrolla tu carrera en un entorno de aprendizaje continuo, con oportunidades de ascenso en UTP y Grupo Intercorp. Descuentos corporativos y educativos: Beneficios exclusivos Intercorp y descuentos en programas de postgrado y formación continua. Excelente clima laboral: Somos una empresa reconocida como Great Place To Work. Trabajar con un equipo altamente calificado dentro de una infraestructura moderna y equipada con la mejor tecnología. “La UTP es una universidad inclusiva y libre de discriminación, que respeta la diversidad y autenticidad de cada uno de los colaboradores.” ¡Más diversos, mejores equipos! *Según resultados GPTW 2026.",
+    "requisitos":  [
+                       null
+                   ],
+    "funciones":  [
+                      "realizarías?",
+                      "Diseña y desarrolla interfaces de usuario atractivas y funcionales utilizando tecnologías Web",
+                      "Asegura que las interfaces sean compatibles con diversos navegadores y dispositivos, con el objetivo de mejorar la satisfacción del usuario",
+                      "Construcción de librerías / código reusable",
+                      "Asegurar la factibilidad técnica de diseños UX/UI",
+                      "Desarrolla componentes, procedimientos y lógica de negocio",
+                      "Diseña y mantiene bases de datos, incluyendo la creación del modelo de datos, creación de esquemas, consultas y gestión de datos",
+                      "Desarrolla internamente e integra APIs de terceros y servicios externos en las aplicaciones para extender su funcionalidad y mejorar la interoperabilidad",
+                      "Implementa prácticas de seguridad en el desarrollo de software, incluyendo la protección contra vulnerabilidades y ataques",
+                      "Optimiza el rendimiento de las aplicaciones web para garantizar tiempos de respuesta rápidos",
+                      "Realiza pruebas unitarias y pruebas de integración para garantizar la calidad del código",
+                      "Propone la tecnología necesaria para la implementación de los diferentes proyectos asociados al equipo",
+                      "¿En qué horario trabajarías?",
+                      "Lunes a viernes de 8:30 am a 6:30 pm. (Modalidad Híbrida)",
+                      "¿Por qué unirte a la UTP?",
+                      "Atractivo salario: Reconocemos tu talento con una compensación por encima del mercado",
+                      "Disfruta de todos los"
+                  ],
+    "beneficios":  [
+                       "exclusivos Intercorp y descuentos en programas de postgrado y formación continua",
+                       "Excelente clima laboral: Somos una empresa reconocida como Great Place To Work",
+                       "Trabajar con un equipo altamente calificado dentro de una infraestructura moderna y equipada con la mejor tecnología",
+                       "“La UTP es una universidad inclusiva y libre de discriminación, que respeta la diversidad y autenticidad de cada uno de los colaboradores.”",
+                       "¡Más diversos, mejores equipos!",
+                       "Según resultados GPTW 2026"
+                   ],
+    "fecha_publicacion":  "2026-11-27",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/fullstack-developer-senior-exp.-node-js-react-aws-universidad-tecnologica-del-peru-1118681528.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/fullstack-developer-senior-exp.-node-js-react-aws-universidad-tecnologica-del-peru-1118681528.html",
+    "descripcion_html":  "\u003cp\u003eLa \u003cstrong\u003eUnidad Corporativa\u003c/strong\u003e de la \u003cstrong\u003eUniversidad Tecnológica del Perú\u003c/strong\u003e, que forma parte del \u003cstrong\u003eGrupo Intercorp\u003c/strong\u003e y es parte del ranking de las mejores empresas para trabajar en el Perú según \u003cstrong\u003eGreat Place to Work*\u003c/strong\u003e, se encuentra en búsqueda del mejor talento, para ocupar la posición de \u003cstrong\u003e“Fullstack Developer Senior”\u003c/strong\u003e, a continuación, los detalles:\u003c/p\u003e\u003cp\u003e\u003cstrong\u003e¿A quiénes buscamos?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eBachiller en Ingeniería de Software, Ingeniería Informática o afines.\u003c/li\u003e \u003cli\u003eIndispensable experiencia \u003cstrong\u003emayor a 6 años\u003c/strong\u003e trabajando como \u003cstrong\u003edesarrollador full stack.\u003c/strong\u003e\u003c/li\u003e \u003cli\u003eIndispensable experiencia \u003cstrong\u003emayor a 4 años como Full Stack\u003c/strong\u003e con \u003cstrong\u003eNode.js + React.\u003c/strong\u003e\u003c/li\u003e \u003cli\u003eExperiencia con \u003cstrong\u003eAWS (Lambda, SQS, S3, RDS).\u003c/strong\u003e\u003c/li\u003e \u003cli\u003eExperiencia con\u003cstrong\u003e integraciones SOAP\u003c/strong\u003e y sistemas enterprise.\u003c/li\u003e \u003cli\u003eExperiencia con \u003cstrong\u003ePostgreSQL avanzado\u003c/strong\u003e (queries complejas, tuning), arquitectura de microservicios en producción, Docker y CI/CD pipelines.\u003c/li\u003e \u003cli\u003eIndispensable experiencia en\u003cstrong\u003e Pre-procesadores de CSS (Sass),\u003c/strong\u003e GIT CLI, CSS3.\u003c/li\u003e \u003cli\u003eIndispensable manejo de \u003cstrong\u003eReact con Typescript\u003c/strong\u003e (minina 1 año).\u003c/li\u003e \u003cli\u003eIndispensable conocimiento de \u003cstrong\u003epatrones de diseño de software.\u003c/strong\u003e\u003c/li\u003e \u003cli\u003eDeseable conocimiento en principios de \u003cstrong\u003eprogramación SOLID,\u003c/strong\u003e \u003cstrong\u003earquitectura hexagonal\u003c/strong\u003e, TailwindCSS.\u003c/li\u003e \u003cli\u003eConocimiento profundo de lenguajes de programación front end como \u003cstrong\u003eHTML5, CSS, JS, Javascript ES5 y ES6.\u003c/strong\u003e\u003c/li\u003e \u003cli\u003eConocimiento profundo en el uso de \u003cstrong\u003eframeworks frontend y backend como React, NodeJS, express, Nestjs.\u003c/strong\u003e\u003c/li\u003e \u003cli\u003eConocimiento de \u003cstrong\u003eBase de datos SQL\u003c/strong\u003e (Postgres, MySQL, o similares).\u003c/li\u003e \u003cli\u003eHaber trabajado con servicios en la nube (AWS, Azure o Google Cloud).\u003c/li\u003e \u003cli\u003eDesarrollo en NodeJS y TypeScript.\u003c/li\u003e \u003cli\u003eDeseable experiencia de \u003cstrong\u003eAPIS Rest y BBDD PostgreSQL\u003c/strong\u003e, CI/CD (incluyendo Shell Scripting).\u003c/li\u003e \u003cli\u003eExperiencia en Context api, React Hooks, React router, Custom hooks, React hook form, React query, Styled components, Promesas, Async/Await, Arrow Functions, Clases, Manejo de Websockets a nivel cliente, Progressive Web Apps (PWA).\u003c/li\u003e \u003cli\u003eMuy valorable experiencia en Swagger, Jest y OWASP.\u003c/li\u003e \u003cli\u003eHabituado/a a trabajar con GitHub.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003e¿Qué funciones realizarías?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eDiseña y desarrolla interfaces de usuario atractivas y funcionales utilizando tecnologías Web.\u003c/li\u003e \u003cli\u003eAsegura que las interfaces sean compatibles con diversos navegadores y dispositivos, con el objetivo de mejorar la satisfacción del usuario.\u003c/li\u003e \u003cli\u003eConstrucción de librerías / código reusable.\u003c/li\u003e \u003cli\u003eAsegurar la factibilidad técnica de diseños UX/UI.\u003c/li\u003e \u003cli\u003eDesarrolla componentes, procedimientos y lógica de negocio.\u003c/li\u003e \u003cli\u003eDiseña y mantiene bases de datos, incluyendo la creación del modelo de datos, creación de esquemas, consultas y gestión de datos.\u003c/li\u003e \u003cli\u003eDesarrolla internamente e integra APIs de terceros y servicios externos en las aplicaciones para extender su funcionalidad y mejorar la interoperabilidad.\u003c/li\u003e \u003cli\u003eImplementa prácticas de seguridad en el desarrollo de software, incluyendo la protección contra vulnerabilidades y ataques.\u003c/li\u003e \u003cli\u003eOptimiza el rendimiento de las aplicaciones web para garantizar tiempos de respuesta rápidos.\u003c/li\u003e \u003cli\u003eRealiza pruebas unitarias y pruebas de integración para garantizar la calidad del código.\u003c/li\u003e \u003cli\u003ePropone la tecnología necesaria para la implementación de los diferentes proyectos asociados al equipo.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003e¿En qué horario trabajarías?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eLunes a viernes de 8:30 am a 6:30 pm. \u003cstrong\u003e(Modalidad Híbrida)\u003c/strong\u003e\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003e¿Por qué unirte a la UTP?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003e\u003cstrong\u003eAtractivo salario:\u003c/strong\u003e Reconocemos tu talento con una compensación por encima del mercado.\u003c/li\u003e \u003cli\u003eDisfruta de todos los \u003cstrong\u003ebeneficios de ley\u003c/strong\u003e que te corresponden por ingresar al corporativo, en planilla desde el primer día.\u003c/li\u003e \u003cli\u003e\u003cstrong\u003eCrecimiento profesional y capacitación constante: \u003c/strong\u003eDesarrolla tu carrera en un entorno de aprendizaje continuo, con oportunidades de ascenso en UTP y Grupo Intercorp.\u003c/li\u003e \u003cli\u003e\u003cstrong\u003eDescuentos corporativos y educativos:\u003c/strong\u003e Beneficios exclusivos Intercorp y descuentos en programas de postgrado y formación continua.\u003c/li\u003e \u003cli\u003e\u003cstrong\u003eExcelente clima laboral:\u003c/strong\u003e Somos una empresa reconocida como Great Place To Work.\u003c/li\u003e \u003cli\u003eTrabajar con un \u003cstrong\u003eequipo altamente calificado\u003c/strong\u003e dentro \u003cstrong\u003ede una infraestructura moderna y equipada con la mejor tecnología.\u003c/strong\u003e\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e“La UTP es una universidad inclusiva y libre de discriminación, que respeta la diversidad y autenticidad de cada uno de los colaboradores.”\u003c/p\u003e\u003cp\u003e¡Más diversos, mejores equipos!\u003c/p\u003e\u003cp\u003e*Según resultados GPTW 2026.\u003c/p\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "27/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
