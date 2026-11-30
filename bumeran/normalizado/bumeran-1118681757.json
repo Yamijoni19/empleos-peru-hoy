@@ -1,0 +1,76 @@
+{
+    "id":  "bumeran-1118681757",
+    "clave":  "id:1118681757",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/mecanico-de-mantenimiento-industrial-1118681757.html",
+                   "capturadoEn":  "2026-11-30T08:23:19+00:00"
+               },
+    "titulo":  "Mecánico de mantenimiento industrial",
+    "empresa":  "Confidencial",
+    "ubicacion":  "Gobierno Regional del Callao",
+    "ciudad":  "Gobierno Regional del Callao",
+    "region":  "Gobierno Regional del Callao",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  2400,
+                    "max":  2600,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 2,400 - S/ 2,600",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Empresa del rubro metalmecánico y mantenimiento industrial ubicada en Fundo Oquendo (Callao) busca 3 Mecánicos Industriales , con un año de experiencia en mantenimiento de equipos industriales y paradas de planta. Requisitos: Experiencia mínima de 1 año en mantenimiento industrial, montaje mecánico, Bombas, Reductores, etc. Lectura e interpretación de planos mecánicos e isométricos. Uso correcto de herramientas de corte, trazo, esmerilado y medición. Residir en el Callao, Ventanilla o Lima Norte (SMP, Los Olivos) por facilidad de acceso a Av. Gambetta. Beneficios: Pago puntual + SCTR activo desde el día 1 + ingreso a planilla al 3er mes. Pago de horas extras según ley. Entrega completa de EPPs y herramientas de trabajo. Grato ambiente laboral y estabilidad por proyectos continuos.",
+    "requisitos":  [
+                       "Experiencia mínima de 1 año en mantenimiento industrial, montaje mecánico, Bombas, Reductores, etc",
+                       "Lectura e interpretación de planos mecánicos e isométricos",
+                       "Uso correcto de herramientas de corte, trazo, esmerilado y medición",
+                       "Residir en el Callao, Ventanilla o Lima Norte (SMP, Los Olivos) por facilidad de acceso a Av. Gambetta"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       "Pago puntual + SCTR activo desde el día 1 + ingreso a planilla al 3er mes",
+                       "Pago de horas extras según ley",
+                       "Entrega completa de EPPs y herramientas de trabajo",
+                       "Grato ambiente laboral y estabilidad por proyectos continuos"
+                   ],
+    "fecha_publicacion":  "2026-11-28",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/mecanico-de-mantenimiento-industrial-1118681757.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/mecanico-de-mantenimiento-industrial-1118681757.html",
+    "descripcion_html":  "\u003cp\u003eEmpresa del rubro metalmecánico y mantenimiento industrial ubicada en Fundo Oquendo (Callao) busca \u003cstrong\u003e 3 Mecánicos Industriales , con un año de experiencia en mantenimiento de equipos industriales y paradas de planta.\u003c/strong\u003e\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eRequisitos:\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eExperiencia mínima de 1 año en mantenimiento industrial, montaje mecánico, Bombas, Reductores, etc.\u003c/li\u003e \u003cli\u003eLectura e interpretación de planos mecánicos e isométricos.\u003c/li\u003e \u003cli\u003eUso correcto de herramientas de corte, trazo, esmerilado y medición.\u003c/li\u003e \u003cli\u003eResidir en el Callao, Ventanilla o Lima Norte (SMP, Los Olivos) por facilidad de acceso a Av. Gambetta.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003eBeneficios:\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003e\u003cem\u003ePago puntual + SCTR activo desde el día 1 + ingreso a planilla al 3er mes.\u003c/em\u003e\u003c/li\u003e \u003cli\u003ePago de horas extras según ley.\u003c/li\u003e \u003cli\u003eEntrega completa de EPPs y herramientas de trabajo.\u003c/li\u003e \u003cli\u003eGrato ambiente laboral y estabilidad por proyectos continuos.\u003c/li\u003e\u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "Mínimo 1 año",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "28/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

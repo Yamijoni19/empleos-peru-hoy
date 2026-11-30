@@ -1,0 +1,75 @@
+{
+    "id":  "bumeran-1118681730",
+    "clave":  "id:1118681730",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/recepcionista-grupo-arbol-de-la-vida-sac-1118681730.html",
+                   "capturadoEn":  "2026-11-30T08:23:30+00:00"
+               },
+    "titulo":  "Recepcionista",
+    "empresa":  "Grupo Arbol de la Vida sac",
+    "ubicacion":  "Lima",
+    "ciudad":  "Lima",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1500,
+                    "max":  2000,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,500 - S/ 2,000",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Recepcionista Resumen del Puesto Buscamos incorporar a nuestro equipo una persona cálida, empática y con vocación de servicio para el puesto de Recepcionista . El candidato ideal disfrutará de la atención personalizada y contribuirá a brindar una excelente experiencia a nuestros pacientes. Responsabilidades Principales Atención presencial, telefónica y por medios digitales a pacientes. Gestión y coordinación de citas, agendas y recordatorios. Seguimiento de consultas, reservas y pacientes. Gestión de pagos y cobranzas con amabilidad. Coordinación con profesionales y apoyo en actividades administrativas de recepción. Requisitos Experiencia mínima de 1 año en recepción, atención al cliente o puestos similares. Excelente comunicación verbal y escrita. Manejo de herramientas de comunicación digital, software de oficina y sistemas de gestión. Capacidad de organización, responsabilidad, iniciativa y discreción. Excelente trato interpersonal, calidez, empatía y una presencia profesional adecuada. Se valorará experiencia en entornos de atención a la salud.",
+    "requisitos":  [
+                       "Experiencia mínima de 1 año en recepción, atención al cliente o puestos similares",
+                       "Excelente comunicación verbal y escrita",
+                       "Manejo de herramientas de comunicación digital, software de oficina y sistemas de gestión",
+                       "Capacidad de organización, responsabilidad, iniciativa y discreción",
+                       "Excelente trato interpersonal, calidez, empatía y una presencia profesional adecuada",
+                       "Se valorará experiencia en entornos de atención a la salud"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-11-28",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/recepcionista-grupo-arbol-de-la-vida-sac-1118681730.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/recepcionista-grupo-arbol-de-la-vida-sac-1118681730.html",
+    "descripcion_html":  "\u003cb\u003eRecepcionista\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eBuscamos incorporar a nuestro equipo una persona cálida, empática y con vocación de servicio para el puesto de \u003cb\u003eRecepcionista\u003c/b\u003e. El candidato ideal disfrutará de la atención personalizada y contribuirá a brindar una excelente experiencia a nuestros pacientes.\u003c/p\u003e \u003cb\u003eResponsabilidades Principales\u003c/b\u003e \u003cul\u003e \u003cli\u003eAtención presencial, telefónica y por medios digitales a pacientes.\u003c/li\u003e \u003cli\u003eGestión y coordinación de citas, agendas y recordatorios.\u003c/li\u003e \u003cli\u003eSeguimiento de consultas, reservas y pacientes.\u003c/li\u003e \u003cli\u003eGestión de pagos y cobranzas con amabilidad.\u003c/li\u003e \u003cli\u003eCoordinación con profesionales y apoyo en actividades administrativas de recepción.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eExperiencia mínima de 1 año en recepción, atención al cliente o puestos similares.\u003c/li\u003e \u003cli\u003eExcelente comunicación verbal y escrita.\u003c/li\u003e \u003cli\u003eManejo de herramientas de comunicación digital, software de oficina y sistemas de gestión.\u003c/li\u003e \u003cli\u003eCapacidad de organización, responsabilidad, iniciativa y discreción.\u003c/li\u003e \u003cli\u003eExcelente trato interpersonal, calidez, empatía y una presencia profesional adecuada.\u003c/li\u003e \u003cli\u003eSe valorará experiencia en entornos de atención a la salud.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "Mínimo 1 año",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "28/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

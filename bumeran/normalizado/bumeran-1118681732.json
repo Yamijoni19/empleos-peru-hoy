@@ -1,0 +1,77 @@
+{
+    "id":  "bumeran-1118681732",
+    "clave":  "id:1118681732",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/asistente-personal-part-time-grupo-arbol-de-la-vida-sac-1118681732.html",
+                   "capturadoEn":  "2026-11-30T08:23:29+00:00"
+               },
+    "titulo":  "Asistente Personal Part Time",
+    "empresa":  "Grupo Arbol de la Vida sac",
+    "ubicacion":  "Cuzco - Urubamba",
+    "ciudad":  "Urubamba",
+    "region":  "Cuzco",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1500,
+                    "max":  1600,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,500 - S/ 1,600",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Asistente Personal Part Time Resumen del Puesto Buscamos una persona organizada, responsable y proactiva para brindar asistencia administrativa y personal a nuestra gerencia. El candidato ideal poseerá excelentes habilidades de comunicación, organización y discreción. Responsabilidades Brindar asistencia administrativa y personal. Gestionar la agenda y coordinar reuniones. Organizar y dar seguimiento a diversas actividades de manera eficiente. Manejar comunicaciones y correspondencia. Mantener la confidencialidad de la información. Requisitos Estudios técnicos o universitarios en Administración, Secretariado Ejecutivo o carreras afines. Manejo de Microsoft Office (Word, Excel y PowerPoint). Inglés a nivel intermedio. Buena comunicación y redacción. Capacidad de organización, planificación y gestión de tareas. Discreción, responsabilidad y confidencialidad. Iniciativa y criterio. Atención al detalle. Condiciones Laborales Modalidad: Part time.",
+    "requisitos":  [
+                       "Estudios técnicos o universitarios en Administración, Secretariado Ejecutivo o carreras afines",
+                       "Manejo de Microsoft Office (Word, Excel y PowerPoint)",
+                       "Inglés a nivel intermedio",
+                       "Buena comunicación y redacción",
+                       "Capacidad de organización, planificación y gestión de tareas",
+                       "Discreción, responsabilidad y confidencialidad",
+                       "Iniciativa y criterio",
+                       "Atención al detalle"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-11-28",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/asistente-personal-part-time-grupo-arbol-de-la-vida-sac-1118681732.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/asistente-personal-part-time-grupo-arbol-de-la-vida-sac-1118681732.html",
+    "descripcion_html":  "\u003cb\u003eAsistente Personal Part Time\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eBuscamos una persona organizada, responsable y proactiva para brindar asistencia administrativa y personal a nuestra gerencia. El candidato ideal poseerá excelentes habilidades de comunicación, organización y discreción.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003eBrindar asistencia administrativa y personal.\u003c/li\u003e \u003cli\u003eGestionar la agenda y coordinar reuniones.\u003c/li\u003e \u003cli\u003eOrganizar y dar seguimiento a diversas actividades de manera eficiente.\u003c/li\u003e \u003cli\u003eManejar comunicaciones y correspondencia.\u003c/li\u003e \u003cli\u003eMantener la confidencialidad de la información.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eEstudios técnicos o universitarios en Administración, Secretariado Ejecutivo o carreras afines.\u003c/li\u003e \u003cli\u003eManejo de Microsoft Office (Word, Excel y PowerPoint).\u003c/li\u003e \u003cli\u003eInglés a nivel intermedio.\u003c/li\u003e \u003cli\u003eBuena comunicación y redacción.\u003c/li\u003e \u003cli\u003eCapacidad de organización, planificación y gestión de tareas.\u003c/li\u003e \u003cli\u003eDiscreción, responsabilidad y confidencialidad.\u003c/li\u003e \u003cli\u003eIniciativa y criterio.\u003c/li\u003e \u003cli\u003eAtención al detalle.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eCondiciones Laborales\u003c/b\u003e \u003cul\u003e \u003cli\u003eModalidad: Part time.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "28/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

@@ -1,0 +1,74 @@
+{
+    "id":  "bumeran-1118681762",
+    "clave":  "id:1118681762",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/aprendiz-de-mantenimiento-mecanico-de-planta-tecpred-1118681762.html",
+                   "capturadoEn":  "2026-11-30T08:23:16+00:00"
+               },
+    "titulo":  "Aprendiz de Mantenimiento Mecánico de Planta",
+    "empresa":  "TECPRED",
+    "ubicacion":  "Arequipa",
+    "ciudad":  "Arequipa",
+    "region":  "Arequipa",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "Aprendiz de Mantenimiento Mecánico de Planta Resumen del Puesto Estamos en la búsqueda de personas con gran potencial y ganas de aprender para unirse a nuestro equipo como Aprendices de Mantenimiento Mecánico de Planta . Esta es una excelente oportunidad para quienes deseen especializarse en áreas clave como mantenimiento predictivo, ensayos no destructivos y mantenimiento preventivo. No se requiere experiencia previa, ya que ofrecemos formación integral desde cero. Responsabilidades Asistir en las tareas de mantenimiento mecánico de planta. Aprender y aplicar técnicas de mantenimiento predictivo y ensayos no destructivos. Colaborar en la ejecución de planes de mantenimiento preventivo. Observar y seguir las indicaciones de los técnicos experimentados. Participar activamente en la formación teórica y práctica proporcionada. Contribuir a un ambiente de trabajo seguro y ordenado. Requisitos Actitud proactiva y disposición para el aprendizaje continuo. Valores sólidos y compromiso con el trabajo. Disponibilidad horaria y flexibilidad. Capacidad para trabajar en equipo. Interés genuino en el área de mantenimiento mecánico. No se requiere experiencia previa.",
+    "requisitos":  [
+                       "Actitud proactiva y disposición para el aprendizaje continuo",
+                       "Valores sólidos y compromiso con el trabajo",
+                       "Disponibilidad horaria y flexibilidad",
+                       "Capacidad para trabajar en equipo",
+                       "Interés genuino en el área de mantenimiento mecánico",
+                       "No se requiere experiencia previa"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-11-28",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/aprendiz-de-mantenimiento-mecanico-de-planta-tecpred-1118681762.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/aprendiz-de-mantenimiento-mecanico-de-planta-tecpred-1118681762.html",
+    "descripcion_html":  "\u003cb\u003eAprendiz de Mantenimiento Mecánico de Planta\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eEstamos en la búsqueda de personas con gran potencial y ganas de aprender para unirse a nuestro equipo como \u003cb\u003eAprendices de Mantenimiento Mecánico de Planta\u003c/b\u003e. Esta es una excelente oportunidad para quienes deseen especializarse en áreas clave como mantenimiento predictivo, ensayos no destructivos y mantenimiento preventivo. No se requiere experiencia previa, ya que ofrecemos formación integral desde cero.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003eAsistir en las tareas de mantenimiento mecánico de planta.\u003c/li\u003e \u003cli\u003eAprender y aplicar técnicas de mantenimiento predictivo y ensayos no destructivos.\u003c/li\u003e \u003cli\u003eColaborar en la ejecución de planes de mantenimiento preventivo.\u003c/li\u003e \u003cli\u003eObservar y seguir las indicaciones de los técnicos experimentados.\u003c/li\u003e \u003cli\u003eParticipar activamente en la formación teórica y práctica proporcionada.\u003c/li\u003e \u003cli\u003eContribuir a un ambiente de trabajo seguro y ordenado.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eActitud proactiva y disposición para el aprendizaje continuo.\u003c/li\u003e \u003cli\u003eValores sólidos y compromiso con el trabajo.\u003c/li\u003e \u003cli\u003eDisponibilidad horaria y flexibilidad.\u003c/li\u003e \u003cli\u003eCapacidad para trabajar en equipo.\u003c/li\u003e \u003cli\u003eInterés genuino en el área de mantenimiento mecánico.\u003c/li\u003e \u003cli\u003eNo se requiere experiencia previa.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "28/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
