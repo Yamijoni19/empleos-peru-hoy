@@ -1,0 +1,70 @@
+{
+    "id":  "bumeran-1118676165",
+    "clave":  "id:1118676165",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/tecnico-de-operacion-y-mantenimiento-huancavelica-sector-hidrocarburos-cl-selection-division-energy-1118676165.html",
+                   "capturadoEn":  "2026-11-30T00:13:19+00:00"
+               },
+    "titulo":  "Técnico de Operación y Mantenimiento (Huancavelica) - Sector Hidrocarburos",
+    "empresa":  "CL SELECTION/ DIVISION ENERGY",
+    "ubicacion":  "Huancavelica",
+    "ciudad":  "Huancavelica",
+    "region":  "Huancavelica",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  4000,
+                    "max":  5000,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 4,000 - S/ 5,000",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "En CL Selection by Cornerstone, firma global especializada en búsqueda y selección de talento, nos encontramos en la búsqueda del mejor perfil para cubrir la siguiente posición para una importante empresa del inmobiliario: \u0026#x1f477;‍ ♂️Técnico de Operación y Mantenimiento - Sector Hidrocarburos ✅Misión del puesto: Operar y mantener el sistema de distribución de gas natural en regiones, incluyendo gasoductos, estaciones, sistemas de almacenamiento y regasificación de LGN, así como los servicios auxiliares asociados a los puntos de recepción, regasificación y distribución. El objetivo principal será garantizar la continuidad, confiabilidad y seguridad de las operaciones del sistema de distribución de gas natural. \u0026#x1f50e; Requisitos del perfil: Técnico titulado de 3 años de formación en alguna de Instrumentación Industrial, Control de Máquinas y Procesos Industriales, Mantenimiento de Maquinaria Industrial o fines. Contar con curso de Operación y Mantenimiento de Válvulas y de Instrumentación Industrial Tener breve vigente Mínimo 3- 5 años de experiencia en actividades de operación y mantenimiento dentro del sector energía. Conocimientos básicos-intermedios en excel, inglés y SAP \u0026#x1f58a; Condiciones: Disponibilidad para residir en Huancavelica ( el candidato deberá residir en dicha ciudad o tener disponibilidad para trasladarse y asumir los costos de su mudanza ) Turnos rotativos de día y noche.",
+    "requisitos":  [
+                       "del"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-11-28",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/tecnico-de-operacion-y-mantenimiento-huancavelica-sector-hidrocarburos-cl-selection-division-energy-1118676165.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/tecnico-de-operacion-y-mantenimiento-huancavelica-sector-hidrocarburos-cl-selection-division-energy-1118676165.html",
+    "descripcion_html":  "\u003cp\u003eEn CL Selection by Cornerstone, firma global especializada en búsqueda y selección de talento, nos encontramos en la búsqueda del mejor perfil para cubrir la siguiente posición para una importante empresa del inmobiliario:\u003c/p\u003e\u003cp\u003e\u0026#x1f477;‍ \u0026#x2642;\u0026#xfe0f;Técnico de Operación y Mantenimiento - Sector Hidrocarburos\u003c/p\u003e\u003cp\u003e\u0026#x2705;Misión del puesto:\u003c/p\u003e\u003cul\u003e \u003cli\u003eOperar y mantener el sistema de distribución de gas natural en regiones, incluyendo gasoductos, estaciones, sistemas de almacenamiento y regasificación de LGN, así como los servicios auxiliares asociados a los puntos de recepción, regasificación y distribución. El objetivo principal será garantizar la continuidad, confiabilidad y seguridad de las operaciones del sistema de distribución de gas natural.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u0026#x1f50e; Requisitos del perfil:\u003c/p\u003e\u003cul\u003e \u003cli\u003eTécnico titulado de 3 años de formación en alguna de Instrumentación Industrial, Control de Máquinas y Procesos Industriales, Mantenimiento de Maquinaria Industrial o fines.\u003c/li\u003e \u003cli\u003eContar con curso de Operación y Mantenimiento de Válvulas y de Instrumentación Industrial\u003c/li\u003e \u003cli\u003eTener breve vigente\u003c/li\u003e \u003cli\u003eMínimo 3- 5 años de experiencia en actividades de operación y mantenimiento dentro del sector energía.\u003c/li\u003e \u003cli\u003eConocimientos básicos-intermedios en excel, inglés y SAP\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u0026#x1f58a; Condiciones:\u003c/p\u003e\u003cul\u003e \u003cli\u003eDisponibilidad para residir en Huancavelica (\u003cem\u003eel candidato deberá residir en dicha ciudad o tener disponibilidad para trasladarse y asumir los costos de su mudanza\u003c/em\u003e)\u003c/li\u003e \u003cli\u003eTurnos rotativos de día y noche.\u003c/li\u003e\u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "Mínimo 5 años",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "28/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

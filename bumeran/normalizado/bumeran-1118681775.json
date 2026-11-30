@@ -1,0 +1,76 @@
+{
+    "id":  "bumeran-1118681775",
+    "clave":  "id:1118681775",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/analista-de-creditos-cooperativa-de-ahorro-y-credito-crl-francisco-bolo-1118681775.html",
+                   "capturadoEn":  "2026-11-30T00:13:26+00:00"
+               },
+    "titulo":  "Analista de Créditos",
+    "empresa":  "COOPERATIVA DE AHORRO Y CREDITO CRL FRANCISCO BOLO",
+    "ubicacion":  "Lima",
+    "ciudad":  "Lima",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1600,
+                    "max":  1800,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,600 - S/ 1,800",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Analista de Créditos Resumen del Puesto Estamos en la búsqueda de un Analista de Créditos con experiencia para unirse a nuestro equipo. El candidato ideal poseerá conocimientos sólidos en evaluación crediticia y gestión de cartera, demostrando proactividad y una fuerte orientación a resultados. Responsabilidades Realizar la evaluación crediticia de solicitudes. Analizar la capacidad de pago de los solicitantes. Gestionar y dar seguimiento a la cartera de créditos. Brindar atención y asesoramiento a los clientes. Colaborar con otros departamentos para asegurar la correcta ejecución de las políticas de crédito. Requisitos Formación profesional o egresado en Administración, Contabilidad, Economía, Finanzas o carreras afines. Experiencia previa en entidades financieras, específicamente en evaluación crediticia y gestión de cartera. Habilidades sólidas en análisis financiero y de riesgo. Capacidad de negociación y excelente trato al cliente. Manejo de herramientas de Microsoft Office. Persona responsable, proactiva, íntegra y orientada al cumplimiento de metas. Disponibilidad inmediata.",
+    "requisitos":  [
+                       "Formación profesional o egresado en Administración, Contabilidad, Economía, Finanzas o carreras afines",
+                       "Experiencia previa en entidades financieras, específicamente en evaluación crediticia y gestión de cartera",
+                       "Habilidades sólidas en análisis financiero y de riesgo",
+                       "Capacidad de negociación y excelente trato al cliente",
+                       "Manejo de herramientas de Microsoft Office",
+                       "Persona responsable, proactiva, íntegra y orientada al cumplimiento de metas",
+                       "Disponibilidad inmediata"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-11-28",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/analista-de-creditos-cooperativa-de-ahorro-y-credito-crl-francisco-bolo-1118681775.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/analista-de-creditos-cooperativa-de-ahorro-y-credito-crl-francisco-bolo-1118681775.html",
+    "descripcion_html":  "\u003cb\u003eAnalista de Créditos\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eEstamos en la búsqueda de un \u003cb\u003eAnalista de Créditos\u003c/b\u003e con experiencia para unirse a nuestro equipo. El candidato ideal poseerá conocimientos sólidos en evaluación crediticia y gestión de cartera, demostrando proactividad y una fuerte orientación a resultados.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003eRealizar la evaluación crediticia de solicitudes.\u003c/li\u003e \u003cli\u003eAnalizar la capacidad de pago de los solicitantes.\u003c/li\u003e \u003cli\u003eGestionar y dar seguimiento a la cartera de créditos.\u003c/li\u003e \u003cli\u003eBrindar atención y asesoramiento a los clientes.\u003c/li\u003e \u003cli\u003eColaborar con otros departamentos para asegurar la correcta ejecución de las políticas de crédito.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eFormación profesional o egresado en Administración, Contabilidad, Economía, Finanzas o carreras afines.\u003c/li\u003e \u003cli\u003eExperiencia previa en entidades financieras, específicamente en evaluación crediticia y gestión de cartera.\u003c/li\u003e \u003cli\u003eHabilidades sólidas en análisis financiero y de riesgo.\u003c/li\u003e \u003cli\u003eCapacidad de negociación y excelente trato al cliente.\u003c/li\u003e \u003cli\u003eManejo de herramientas de Microsoft Office.\u003c/li\u003e \u003cli\u003ePersona responsable, proactiva, íntegra y orientada al cumplimiento de metas.\u003c/li\u003e \u003cli\u003eDisponibilidad inmediata.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "28/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

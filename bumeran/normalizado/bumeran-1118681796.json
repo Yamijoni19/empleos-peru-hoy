@@ -1,0 +1,75 @@
+{
+    "id":  "bumeran-1118681796",
+    "clave":  "id:1118681796",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/analista-contable-norcobre-1118681796.html",
+                   "capturadoEn":  "2026-11-30T00:13:12+00:00"
+               },
+    "titulo":  "Analista Contable",
+    "empresa":  "Norcobre",
+    "ubicacion":  "Lima - San Isidro",
+    "ciudad":  "San Isidro",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  4200,
+                    "max":  5400,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 4,200 - S/ 5,400",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Analista Contable Resumen del Puesto Buscamos un Analista Contable experimentado para unirse a nuestro equipo. El candidato ideal tendrá un fuerte conocimiento de los principios contables generalmente aceptados (PCGA) y será capaz de trabajar de forma independiente y como parte de un equipo. Responsabilidades Preparar y analizar estados financieros. Realizar auditorías internas y externas. Desarrollar e implementar procedimientos contables. Trabajar con otros departamentos para garantizar la precisión de los registros financieros. Mantenerse al día de los cambios en las regulaciones contables. Requisitos Licenciatura en Contabilidad o campo relacionado. 3+ años de experiencia en contabilidad. Fuerte conocimiento de los PCGA. Excelentes habilidades analíticas y de resolución de problemas. Capacidad para trabajar de forma independiente y como parte de un equipo. Excelentes habilidades de comunicación escrita y verbal.",
+    "requisitos":  [
+                       "Licenciatura en Contabilidad o campo relacionado",
+                       "3+ años de experiencia en contabilidad",
+                       "Fuerte conocimiento de los PCGA",
+                       "Excelentes habilidades analíticas y de resolución de problemas",
+                       "Capacidad para trabajar de forma independiente y como parte de un equipo",
+                       "Excelentes habilidades de comunicación escrita y verbal"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-11-28",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/analista-contable-norcobre-1118681796.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/analista-contable-norcobre-1118681796.html",
+    "descripcion_html":  "\u003cb\u003eAnalista Contable\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eBuscamos un \u003cb\u003eAnalista Contable\u003c/b\u003e experimentado para unirse a nuestro equipo. El candidato ideal tendrá un fuerte conocimiento de los principios contables generalmente aceptados (PCGA) y será capaz de trabajar de forma independiente y como parte de un equipo.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003ePreparar y analizar estados financieros.\u003c/li\u003e \u003cli\u003eRealizar auditorías internas y externas.\u003c/li\u003e \u003cli\u003eDesarrollar e implementar procedimientos contables.\u003c/li\u003e \u003cli\u003eTrabajar con otros departamentos para garantizar la precisión de los registros financieros.\u003c/li\u003e \u003cli\u003eMantenerse al día de los cambios en las regulaciones contables.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eLicenciatura en Contabilidad o campo relacionado.\u003c/li\u003e \u003cli\u003e3+ años de experiencia en contabilidad.\u003c/li\u003e \u003cli\u003eFuerte conocimiento de los PCGA.\u003c/li\u003e \u003cli\u003eExcelentes habilidades analíticas y de resolución de problemas.\u003c/li\u003e \u003cli\u003eCapacidad para trabajar de forma independiente y como parte de un equipo.\u003c/li\u003e \u003cli\u003eExcelentes habilidades de comunicación escrita y verbal.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "28/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
