@@ -1,0 +1,74 @@
+{
+    "id":  "bumeran-1118683721",
+    "clave":  "id:1118683721",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/ayudante-de-cocina-valentino-chicharroneria-1118683721.html",
+                   "capturadoEn":  "2026-12-01T11:49:24+00:00"
+               },
+    "titulo":  "Ayudante de Cocina",
+    "empresa":  "Valentino Chicharronería",
+    "ubicacion":  "Lima",
+    "ciudad":  "Lima",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1800,
+                    "max":  2000,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,800 - S/ 2,000",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Ayudante de Cocina Resumen del Puesto Estamos en la búsqueda de un Ayudante de Cocina proactivo y con ganas de integrarse a un equipo dinámico. El candidato ideal poseerá experiencia previa en entornos de gastronomía, preferentemente en cafeterías o locales de sándwiches, y demostrará una actitud colaborativa y de aprendizaje continuo. Responsabilidades Asistir en la preparación de alimentos y bebidas según las directrices establecidas. Colaborar en el mantenimiento de la limpieza y el orden en la cocina y áreas de trabajo. Apoyar al equipo de cocina en las tareas diarias para asegurar un servicio eficiente. Garantizar el cumplimiento de las normas de higiene y seguridad alimentaria. Participar en la recepción y almacenamiento de insumos. Requisitos Experiencia mínima de 6 meses en puestos similares, preferentemente en el sector de cafeterías o elaboración de sándwiches. Capacidad para trabajar en equipo y bajo presión. Actitud positiva y disposición para aprender. Conocimientos básicos de manipulación de alimentos. Disponibilidad para comenzar a trabajar de forma inmediata.",
+    "requisitos":  [
+                       "Experiencia mínima de 6 meses en puestos similares, preferentemente en el sector de cafeterías o elaboración de sándwiches",
+                       "Capacidad para trabajar en equipo y bajo presión",
+                       "Actitud positiva y disposición para aprender",
+                       "Conocimientos básicos de manipulación de alimentos",
+                       "Disponibilidad para comenzar a trabajar de forma inmediata"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-11-30",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/ayudante-de-cocina-valentino-chicharroneria-1118683721.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/ayudante-de-cocina-valentino-chicharroneria-1118683721.html",
+    "descripcion_html":  "\u003cb\u003eAyudante de Cocina\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eEstamos en la búsqueda de un \u003cb\u003eAyudante de Cocina\u003c/b\u003e proactivo y con ganas de integrarse a un equipo dinámico. El candidato ideal poseerá experiencia previa en entornos de gastronomía, preferentemente en cafeterías o locales de sándwiches, y demostrará una actitud colaborativa y de aprendizaje continuo.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003eAsistir en la preparación de alimentos y bebidas según las directrices establecidas.\u003c/li\u003e \u003cli\u003eColaborar en el mantenimiento de la limpieza y el orden en la cocina y áreas de trabajo.\u003c/li\u003e \u003cli\u003eApoyar al equipo de cocina en las tareas diarias para asegurar un servicio eficiente.\u003c/li\u003e \u003cli\u003eGarantizar el cumplimiento de las normas de higiene y seguridad alimentaria.\u003c/li\u003e \u003cli\u003eParticipar en la recepción y almacenamiento de insumos.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eExperiencia mínima de 6 meses en puestos similares, preferentemente en el sector de cafeterías o elaboración de sándwiches.\u003c/li\u003e \u003cli\u003eCapacidad para trabajar en equipo y bajo presión.\u003c/li\u003e \u003cli\u003eActitud positiva y disposición para aprender.\u003c/li\u003e \u003cli\u003eConocimientos básicos de manipulación de alimentos.\u003c/li\u003e \u003cli\u003eDisponibilidad para comenzar a trabajar de forma inmediata.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "Mínimo 6 años",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "30/11/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
