@@ -1,0 +1,81 @@
+{
+    "id":  "bumeran-1118685533",
+    "clave":  "id:1118685533",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/analista-programador-de-sistemas-1118685533.html",
+                   "capturadoEn":  "2026-12-02T10:51:04+00:00"
+               },
+    "titulo":  "Analista Programador de Sistemas",
+    "empresa":  "Confidencial",
+    "ubicacion":  "Lima - San Borja",
+    "ciudad":  "San Borja",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "TEMPORARY",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "Analista Programador de Sistemas ¿Cuáles serán las funciones? Gestionar y desarrollar los proyectos y requerimietos en los sistemas de información asegurando una atención oportuna. Atender y brindar solución a los soportes relacionados a la funcionalidad de los sistemas de información para garantizar una adecuada operatividad. Elaborar los instructivos de los sistemas de información, para garantizar que se ejecuten de manera correcta. Dar propuestas sobre la documentación técnica emitida preliminarmente, a fin de asegurar un mejor resultado en las soluciones a implementar. ¿Qué estamos buscando? Bachiller o titulado de las carreras universitarias de ingeniería de sistemas, computación o informática. Experiencia de 04 años como analista de sistemas de información. Conocimientos en lenguajes de programación (Visual Basic (.NET), C Sharp, Phyton, etc) SQL y gestión de proyectos. Disponibilidad para trabajar de forma presencial de Lunes a Viernes tiempo completo. ¿Cuáles son los beneficios? Ingreso a planilla con todos los beneficios de ley. Oportunidad de desarrollo. Buen ambiente laboral. Utilidades.",
+    "requisitos":  [
+                       null
+                   ],
+    "funciones":  [
+                      "Gestionar y desarrollar los proyectos y requerimietos en los sistemas de información asegurando una atención oportuna",
+                      "Atender y brindar solución a los soportes relacionados a la funcionalidad de los sistemas de información para garantizar una adecuada operatividad",
+                      "Elaborar los instructivos de los sistemas de información, para garantizar que se ejecuten de manera correcta",
+                      "Dar propuestas sobre la documentación técnica emitida preliminarmente, a fin de asegurar un mejor resultado en las soluciones a implementar",
+                      "¿Qué estamos buscando?",
+                      "Bachiller o titulado de las carreras universitarias de ingeniería de sistemas, computación o informática",
+                      "Experiencia de 04 años como analista de sistemas de información",
+                      "Conocimientos en lenguajes de programación (Visual Basic (.NET), C Sharp, Phyton, etc) SQL y gestión de proyectos",
+                      "Disponibilidad para trabajar de forma presencial de Lunes a Viernes tiempo completo",
+                      "¿Cuáles son los"
+                  ],
+    "beneficios":  [
+                       "de ley",
+                       "Oportunidad de desarrollo",
+                       "Buen ambiente laboral",
+                       "Utilidades"
+                   ],
+    "fecha_publicacion":  "2026-12-02",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/analista-programador-de-sistemas-1118685533.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/analista-programador-de-sistemas-1118685533.html",
+    "descripcion_html":  "\u003cp\u003eAnalista Programador de Sistemas\u003c/p\u003e\u003cp\u003e\u003cstrong\u003e¿Cuáles serán las funciones?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eGestionar y desarrollar los proyectos y requerimietos en los sistemas de información asegurando una atención oportuna.\u003c/li\u003e \u003cli\u003eAtender y brindar solución a los soportes relacionados a la funcionalidad de los sistemas de información para garantizar una adecuada operatividad.\u003c/li\u003e \u003cli\u003eElaborar los instructivos de los sistemas de información, para garantizar que se ejecuten de manera correcta.\u003c/li\u003e \u003cli\u003eDar propuestas sobre la documentación técnica emitida preliminarmente, a fin de asegurar un mejor resultado en las soluciones a implementar.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003e¿Qué estamos buscando?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eBachiller o titulado de las carreras universitarias de ingeniería de sistemas, computación o informática.\u003c/li\u003e \u003cli\u003eExperiencia de 04 años como analista de sistemas de información.\u003c/li\u003e \u003cli\u003eConocimientos en lenguajes de programación (Visual Basic (.NET), C Sharp, Phyton, etc) SQL y gestión de proyectos.\u003c/li\u003e \u003cli\u003eDisponibilidad para trabajar de forma presencial de Lunes a Viernes tiempo completo.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003e¿Cuáles son los beneficios?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eIngreso a planilla con todos los beneficios de ley.\u003c/li\u003e \u003cli\u003eOportunidad de desarrollo.\u003c/li\u003e \u003cli\u003eBuen ambiente laboral.\u003c/li\u003e \u003cli\u003eUtilidades.\u003c/li\u003e\u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "Full-time",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "02/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

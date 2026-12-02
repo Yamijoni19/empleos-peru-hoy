@@ -1,0 +1,69 @@
+{
+    "id":  "bumeran-1118685535",
+    "clave":  "id:1118685535",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/asistente-fabricacion-canete-trust-consulting-1118685535.html",
+                   "capturadoEn":  "2026-12-02T10:51:02+00:00"
+               },
+    "titulo":  "Asistente Fabricación - Cañete",
+    "empresa":  "TRUST CONSULTING",
+    "ubicacion":  "Lima - San Vicente de Cañete",
+    "ciudad":  "San Vicente de Cañete",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "Importante empresa de Consumo Masivo, se encuentra en busca de una Asistente Administrativo Fabricación para la ciudad de Cañete. ¿Cuáles serán tu restos? Gestionar bases de datos de indicadores para exposición de resultados día, mes, semana y año. Gestionar requerimientos de abastecimiento de bienes y/o servicios que sean pedidos por equipo de operaciones. Gestionar sistema de marcación de asistencia de colaboradores fiscalizados para planilla de pagos. Asistir al equipo líder en coordinaciones con contactos externos o internos para asuntos administrativos o coordinaciones técnicas de rutina. Gestionar base de datos de gastos fijos del área para seguimiento del presupuesto. ¿Qué necesitas? Bachiller en Ingeniería Industrial, quimica, mecánica, eléctrica o afines (Nivel Universitario) Experiencia en empresas de consumo masivo o industrial Estudios en Costos y Presupuestos Proyecciones Experiencia en gestión de base de datos Nivel de Excel Avanzado (INDISPENSABLE – SE EVALUARÁ) Power Point Avanzado Nivel de Power BI Intermedio Manejo de SAP (Módulo de Materiales)",
+    "requisitos":  [
+                       null
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-12-02",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/asistente-fabricacion-canete-trust-consulting-1118685535.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/asistente-fabricacion-canete-trust-consulting-1118685535.html",
+    "descripcion_html":  "\u003cp\u003eImportante empresa de Consumo Masivo, se encuentra en busca de una \u003cstrong\u003eAsistente Administrativo Fabricación\u003c/strong\u003e para la ciudad de \u003cstrong\u003eCañete.\u003c/strong\u003e\u003c/p\u003e\u003cp\u003e\u003cstrong\u003e¿Cuáles serán tu restos?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eGestionar bases de datos de indicadores para exposición de resultados día, mes, semana y año.\u003c/li\u003e \u003cli\u003eGestionar requerimientos de abastecimiento de bienes y/o servicios que sean pedidos por equipo de operaciones.\u003c/li\u003e \u003cli\u003eGestionar sistema de marcación de asistencia de colaboradores fiscalizados para planilla de pagos.\u003c/li\u003e \u003cli\u003eAsistir al equipo líder en coordinaciones con contactos externos o internos para asuntos administrativos o coordinaciones técnicas de rutina.\u003c/li\u003e \u003cli\u003eGestionar base de datos de gastos fijos del área para seguimiento del presupuesto.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003e¿Qué necesitas?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eBachiller en Ingeniería Industrial, quimica, mecánica, eléctrica o afines (Nivel Universitario)\u003c/li\u003e \u003cli\u003eExperiencia en empresas de consumo masivo o industrial\u003c/li\u003e \u003cli\u003eEstudios en Costos y Presupuestos\u003c/li\u003e \u003cli\u003eProyecciones\u003c/li\u003e \u003cli\u003eExperiencia en gestión de base de datos\u003c/li\u003e \u003cli\u003eNivel de Excel Avanzado (INDISPENSABLE – SE EVALUARÁ)\u003c/li\u003e \u003cli\u003ePower Point Avanzado\u003c/li\u003e \u003cli\u003eNivel de Power BI Intermedio\u003c/li\u003e \u003cli\u003eManejo de SAP (Módulo de Materiales)\u003c/li\u003e\u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "02/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
