@@ -1,0 +1,73 @@
+{
+    "id":  "bumeran-1118082191",
+    "clave":  "id:1118082191",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/vendedor-de-campo-consumo-masivo-talento-peru-s.a.c.-1118082191.html",
+                   "capturadoEn":  "2026-12-04T08:36:46+00:00"
+               },
+    "titulo":  "Vendedor de Campo - Consumo Masivo",
+    "empresa":  "TALENTO PERU S.A.C.",
+    "ubicacion":  "Lima - Rímac",
+    "ciudad":  "Rímac",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "¡ÚNETE A NUESTRO EQUIPO DE VENTAS! INGRESO INMEDIATO En Talento Perú, consultora líder en RRHH, buscamos VENDEDORES DE CAMPO con experiencia para importante distribuidora de consumo masivo en la zona de LIMA CENTRO. ¿QUÉ OFRECEMOS? - Comisiones Ilimitadas -Planilla Régimen General: Desde el 1er día (Seguro Vida Ley, Asignación Familiar, CTS, Vacaciones, Gratificación). - Pagos puntuales (Quincena y Fin de mes). REQUISITOS INDISPENSABLES: -Experiencia: Mínimo 8 meses a 1 año en ventas de campo / ruta / preventa (Comprobada). - Disponibilidad: Lunes a Sábado de 6:45 am a término de ruta (4pm). - Zona de Trabajo: Lima Centro (Cercado de Lima, San Juan de Lurigacho, El Agustino, Independencia y Rimac.) ¡SI CUMPLES CON EL PERFIL, COMUNICATE AL 994859195. ENTREVISTAS RÁPIDAS E INMEDIATAS.",
+    "requisitos":  [
+                       "INDISPENSABLES",
+                       "Experiencia: Mínimo 8 meses a 1 año en ventas de campo / ruta / preventa (Comprobada)",
+                       "Disponibilidad: Lunes a Sábado de 6:45 am a término de ruta (4pm)",
+                       "Zona de Trabajo: Lima Centro (Cercado de Lima, San Juan de Lurigacho, El Agustino, Independencia y Rimac.)",
+                       "¡SI CUMPLES CON EL"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-12-02",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/vendedor-de-campo-consumo-masivo-talento-peru-s.a.c.-1118082191.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/vendedor-de-campo-consumo-masivo-talento-peru-s.a.c.-1118082191.html",
+    "descripcion_html":  "\u003cp\u003e\u003cstrong\u003e¡ÚNETE A NUESTRO EQUIPO DE VENTAS! INGRESO INMEDIATO\u003c/strong\u003e\u003c/p\u003e\u003cp\u003eEn Talento Perú, consultora líder en RRHH, buscamos VENDEDORES DE CAMPO con experiencia para importante distribuidora de consumo masivo en la zona de LIMA CENTRO.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003e¿QUÉ OFRECEMOS?\u003c/strong\u003e\u003c/p\u003e\u003cp\u003e- Comisiones Ilimitadas\u003c/p\u003e\u003cp\u003e-Planilla Régimen General: Desde el 1er día (Seguro Vida Ley, Asignación Familiar, CTS, Vacaciones, Gratificación).\u003c/p\u003e\u003cp\u003e- Pagos puntuales (Quincena y Fin de mes).\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eREQUISITOS INDISPENSABLES:\u003c/strong\u003e\u003c/p\u003e\u003cp\u003e\u003cstrong\u003e-Experiencia:\u003c/strong\u003e Mínimo 8 meses a 1 año en ventas de campo / ruta / preventa (Comprobada).\u003c/p\u003e\u003cp\u003e\u003cstrong\u003e- Disponibilidad:\u003c/strong\u003e Lunes a Sábado de 6:45 am a término de ruta (4pm).\u003c/p\u003e\u003cp\u003e\u003cstrong\u003e- Zona de Trabajo: \u003c/strong\u003eLima Centro (Cercado de Lima, San Juan de Lurigacho, El Agustino, Independencia y Rimac.)\u003c/p\u003e\u003cp\u003e\u003cstrong\u003e¡SI CUMPLES CON EL PERFIL, COMUNICATE AL 994859195.\u003c/strong\u003e\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eENTREVISTAS RÁPIDAS E INMEDIATAS.\u003c/strong\u003e\u003c/p\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "02/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

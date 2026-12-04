@@ -1,0 +1,72 @@
+{
+    "id":  "bumeran-1118687168",
+    "clave":  "id:1118687168",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/practicante-de-logistica-sonqocat-1118687168.html",
+                   "capturadoEn":  "2026-12-04T08:36:55+00:00"
+               },
+    "titulo":  "Practicante de Logística",
+    "empresa":  "SONQOCAT",
+    "ubicacion":  "Lima",
+    "ciudad":  "Lima",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1250,
+                    "max":  1300,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,250 - S/ 1,300",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Practicante de Logística Resumen del Puesto Buscamos un Practicante de Logística proactivo, organizado y con gran disposición para aprender y desarrollarse profesionalmente. Esta es una excelente oportunidad para iniciar tu carrera en el área de logística. Responsabilidades Colaborar en la elaboración de órdenes de compra y la coordinación con proveedores. Participar en la recepción y verificación de mercadería. Apoyar en el control de ingresos y salidas de productos. Asistir en la coordinación y verificación de despachos. Contribuir al control de stock y la realización de inventarios físicos. Ayudar en la elaboración de reportes logísticos. Requisitos Estudiante de últimos ciclos de carreras como Administración, Ingeniería Industrial, Contabilidad o afines. Conocimiento intermedio de Excel (deseable). Demostrar responsabilidad, honestidad y capacidad de organización. Ofrecemos Oportunidad de aprendizaje y desarrollo profesional en el área de logística. Experiencia práctica en diversas funciones logísticas.",
+    "requisitos":  [
+                       "Estudiante de últimos ciclos de carreras como Administración, Ingeniería Industrial, Contabilidad o afines",
+                       "Conocimiento intermedio de Excel (deseable)",
+                       "Demostrar responsabilidad, honestidad y capacidad de organización"
+                   ],
+    "funciones":  [
+                      "logísticas"
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-12-02",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/practicante-de-logistica-sonqocat-1118687168.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/practicante-de-logistica-sonqocat-1118687168.html",
+    "descripcion_html":  "\u003cb\u003ePracticante de Logística\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eBuscamos un \u003cb\u003ePracticante de Logística\u003c/b\u003e proactivo, organizado y con gran disposición para aprender y desarrollarse profesionalmente. Esta es una excelente oportunidad para iniciar tu carrera en el área de logística.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003eColaborar en la elaboración de órdenes de compra y la coordinación con proveedores.\u003c/li\u003e \u003cli\u003eParticipar en la recepción y verificación de mercadería.\u003c/li\u003e \u003cli\u003eApoyar en el control de ingresos y salidas de productos.\u003c/li\u003e \u003cli\u003eAsistir en la coordinación y verificación de despachos.\u003c/li\u003e \u003cli\u003eContribuir al control de stock y la realización de inventarios físicos.\u003c/li\u003e \u003cli\u003eAyudar en la elaboración de reportes logísticos.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eEstudiante de últimos ciclos de carreras como Administración, Ingeniería Industrial, Contabilidad o afines.\u003c/li\u003e \u003cli\u003eConocimiento intermedio de Excel (deseable).\u003c/li\u003e \u003cli\u003eDemostrar responsabilidad, honestidad y capacidad de organización.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eOfrecemos\u003c/b\u003e \u003cul\u003e \u003cli\u003eOportunidad de aprendizaje y desarrollo profesional en el área de logística.\u003c/li\u003e \u003cli\u003eExperiencia práctica en diversas funciones logísticas.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "02/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

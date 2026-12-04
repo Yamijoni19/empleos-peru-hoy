@@ -1,0 +1,76 @@
+{
+    "id":  "bumeran-1118687195",
+    "clave":  "id:1118687195",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/6-almaceneros-sueldo-alimentacion-bono-de-movilidad-cv-1118687195.html",
+                   "capturadoEn":  "2026-12-04T08:36:35+00:00"
+               },
+    "titulo":  "6 Almaceneros Sueldo + Alimentación + Bono de movilidad",
+    "empresa":  "CV+",
+    "ubicacion":  "Lima - Ate",
+    "ciudad":  "Ate",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1230,
+                    "max":  1230,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,230.00",
+                    "fuente_salario":  "regex"
+                },
+    "descripcion":  "(6) Auxiliares de almacén Nuestro cliente, una empresa del sector motero especializada en importación y representación, está en búsqueda de un Auxiliares de almacén (Ate) para sumarse a su equipo. Beneficios: Salario competitivo + bono de movilidad + vale de alimentos + horas extras remuneradas. Ingreso a planilla completa desde el primer día (gratificaciones, CTS, utilidades, etc.). Turno fijo desde el primer día. Requisitos: Secundaria completa (indispensable). Experiencia previa en almacén. Certijoven Funciones: Estiba y organización de productos. Recepción y despacho de mercadería. Mantenimiento del orden en el almacén. Picking y packing de productos, materiales y repuestos. \u0026#x1f4e9; Si cumples con los requisitos y te interesa la posición, envíanos tu CV actualizado por este medio.",
+    "requisitos":  [
+                       "y te interesa la posición, envíanos tu CV actualizado por este medio"
+                   ],
+    "funciones":  [
+                      "Estiba y organización de productos",
+                      "Recepción y despacho de mercadería",
+                      "Mantenimiento del orden en el almacén",
+                      "Picking y packing de productos, materiales y repuestos",
+                      "\u0026#x1f4e9; Si cumples con los"
+                  ],
+    "beneficios":  [
+                       "Salario competitivo + bono de movilidad + vale de alimentos + horas extras remuneradas",
+                       "Ingreso a planilla completa desde el primer día (gratificaciones, CTS, utilidades, etc.)",
+                       "Turno fijo desde el primer día"
+                   ],
+    "fecha_publicacion":  "2026-12-02",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/6-almaceneros-sueldo-alimentacion-bono-de-movilidad-cv-1118687195.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/6-almaceneros-sueldo-alimentacion-bono-de-movilidad-cv-1118687195.html",
+    "descripcion_html":  "\u003cp\u003e\u003cstrong\u003e(6) Auxiliares de almacén\u003c/strong\u003e\u003c/p\u003e\u003cp\u003eNuestro cliente, una empresa del sector motero especializada en importación y representación, está en búsqueda de un Auxiliares de almacén \u003cstrong\u003e(Ate) \u003c/strong\u003epara sumarse a su equipo.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eBeneficios:\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eSalario competitivo + bono de movilidad + vale de alimentos + horas extras remuneradas.\u003c/li\u003e \u003cli\u003eIngreso a planilla completa desde el primer día (gratificaciones, CTS, utilidades, etc.).\u003c/li\u003e \u003cli\u003eTurno fijo desde el primer día.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003eRequisitos:\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eSecundaria completa (indispensable).\u003c/li\u003e \u003cli\u003eExperiencia previa en almacén.\u003c/li\u003e \u003cli\u003eCertijoven\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003eFunciones:\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eEstiba y organización de productos.\u003c/li\u003e \u003cli\u003eRecepción y despacho de mercadería.\u003c/li\u003e \u003cli\u003eMantenimiento del orden en el almacén.\u003c/li\u003e \u003cli\u003ePicking y packing de productos, materiales y repuestos.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u0026#x1f4e9; \u003cstrong\u003eSi cumples con los requisitos y te interesa la posición, envíanos tu CV actualizado por este medio.\u003c/strong\u003e\u003c/p\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "02/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

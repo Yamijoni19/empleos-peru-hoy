@@ -1,0 +1,72 @@
+{
+    "id":  "bumeran-1118687155",
+    "clave":  "id:1118687155",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/personal-de-limpieza-one-servicios-corporativos-e.i.r.l-1118687155.html",
+                   "capturadoEn":  "2026-12-04T08:37:08+00:00"
+               },
+    "titulo":  "PERSONAL DE LIMPIEZA",
+    "empresa":  "ONE SERVICIOS CORPORATIVOS E.I.R.L",
+    "ubicacion":  "Lima - Miraflores",
+    "ciudad":  "Miraflores",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "Buscamos una persona responsable, puntual, ordenada, honesta, proactiva y comprometida, con experiencia en limpieza de oficinas, empresas, tiendas o establecimientos comerciales. Debe tener buena disposición para el trabajo en equipo, cuidado de los bienes de la empresa y capacidad para mantener los ambientes en óptimas condiciones sin supervisión permanente. Funciones principales: Limpieza y mantenimiento de oficinas, tienda, Almacen, servicios higiénicos y áreas comunes. Limpieza de mobiliario, vitrinas y superficies externas de equipos de oficina y equipos. Mantener almacenes y ambientes ordenados, despejados y en buenas condiciones. Manejo y disposición adecuada de residuos. Apoyo en la preparación de ambientes para reuniones, capacitaciones, eventos y visitas. Recepción básica de visitas y proveedores cuando sea requerido. Informar oportunamente cualquier daño, desperfecto o situación de riesgo. Cumplir las normas de seguridad, higiene, confidencialidad y disposiciones de la empresa. Realizar otras actividades afines al puesto asignadas por su jefe inmediato. Horario Lunes a viernes de 8:00 am a 6:00 pm Sueldo: Superior al mercado. Régimen : Mype Lugar de trabajo: Empleo presencial",
+    "requisitos":  [
+                       null
+                   ],
+    "funciones":  [
+                      "principales",
+                      "Limpieza y mantenimiento de oficinas, tienda, Almacen, servicios higiénicos y áreas comunes",
+                      "Limpieza de mobiliario, vitrinas y superficies externas de equipos de oficina y equipos",
+                      "Mantener almacenes y ambientes ordenados, despejados y en buenas"
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-12-02",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/personal-de-limpieza-one-servicios-corporativos-e.i.r.l-1118687155.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/personal-de-limpieza-one-servicios-corporativos-e.i.r.l-1118687155.html",
+    "descripcion_html":  "\u003cp\u003eBuscamos una persona responsable, puntual, ordenada, honesta, proactiva y comprometida, con experiencia en limpieza de oficinas, empresas, tiendas o establecimientos comerciales. Debe tener buena disposición para el trabajo en equipo, cuidado de los bienes de la empresa y capacidad para mantener los ambientes en óptimas condiciones sin supervisión permanente.\u003c/p\u003e\u003cp\u003eFunciones principales:\u003c/p\u003e\u003cp\u003eLimpieza y mantenimiento de oficinas, tienda, Almacen, servicios higiénicos y áreas comunes.\u003c/p\u003e\u003cp\u003eLimpieza de mobiliario, vitrinas y superficies externas de equipos de oficina y equipos.\u003c/p\u003e\u003cp\u003eMantener almacenes y ambientes ordenados, despejados y en buenas condiciones.\u003c/p\u003e\u003cp\u003eManejo y disposición adecuada de residuos.\u003c/p\u003e\u003cp\u003eApoyo en la preparación de ambientes para reuniones, capacitaciones, eventos y visitas.\u003c/p\u003e\u003cp\u003eRecepción básica de visitas y proveedores cuando sea requerido.\u003c/p\u003e\u003cp\u003eInformar oportunamente cualquier daño, desperfecto o situación de riesgo.\u003c/p\u003e\u003cp\u003eCumplir las normas de seguridad, higiene, confidencialidad y disposiciones de la empresa.\u003c/p\u003e\u003cp\u003eRealizar otras actividades afines al puesto asignadas por su jefe inmediato.\u003c/p\u003e\u003cp\u003eHorario Lunes a viernes de 8:00 am a 6:00 pm\u003c/p\u003e\u003cp\u003eSueldo: Superior al mercado.\u003c/p\u003e\u003cp\u003eRégimen : Mype\u003c/p\u003e\u003cp\u003eLugar de trabajo: Empleo presencial\u003c/p\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "02/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
