@@ -1,0 +1,74 @@
+{
+    "id":  "bumeran-1118685529",
+    "clave":  "id:1118685529",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/asesor-de-ventas--acabados-de-interiores-surcenter-1118685529.html",
+                   "capturadoEn":  "2026-12-04T17:57:15+00:00"
+               },
+    "titulo":  "Asesor de Ventas – Acabados de Interiores",
+    "empresa":  "SURCENTER",
+    "ubicacion":  "Lima - Surquillo",
+    "ciudad":  "Surquillo",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1500,
+                    "max":  1501,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,500 - S/ 1,501",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Asesor de Ventas – Acabados de Interiores Resumen del Puesto Estamos en la búsqueda de un(a) Asesor(a) de Ventas , con orientación a resultados y sólidas habilidades comerciales, para brindar asesoramiento a nuestros clientes en soluciones y productos de acabados de interiores. El candidato ideal será proactivo y tendrá la capacidad de identificar las necesidades del cliente para ofrecer las mejores alternativas. Responsabilidades Principales Elaboración y envío de cotizaciones comerciales. Atención y asesoramiento a clientes nuevos y actuales. Seguimiento de cotizaciones y oportunidades comerciales hasta el cierre de la venta. Asesoramiento técnico y comercial sobre productos, materiales y soluciones de acabados de interiores. Otras funciones relacionadas con el puesto asignadas por el jefe inmediato. Requisitos Estudios técnicos o universitarios en curso o culminados en Arquitectura, Diseño de Interiores, Diseño de Espacios, Administración o carreras afines. Experiencia mínima de 6 meses en ventas. Experiencia en el rubro de construcción, acabados de interiores o afines (deseable). Manejo de Microsoft Office a nivel básico. Habilidades de negociación y atención al cliente.",
+    "requisitos":  [
+                       "Estudios técnicos o universitarios en curso o culminados en Arquitectura, Diseño de Interiores, Diseño de Espacios, Administración o carreras afines",
+                       "Experiencia mínima de 6 meses en ventas",
+                       "Experiencia en el rubro de construcción, acabados de interiores o afines (deseable)",
+                       "Manejo de Microsoft Office a nivel básico",
+                       "Habilidades de negociación y atención al cliente"
+                   ],
+    "funciones":  [
+                      "relacionadas con el puesto asignadas por el jefe inmediato"
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-12-04",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/asesor-de-ventas--acabados-de-interiores-surcenter-1118685529.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/asesor-de-ventas--acabados-de-interiores-surcenter-1118685529.html",
+    "descripcion_html":  "\u003cp\u003e\u003cstrong\u003eAsesor de Ventas – Acabados de Interiores\u003c/strong\u003e\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eResumen del Puesto\u003c/strong\u003e\u003c/p\u003e\u003cp\u003eEstamos en la búsqueda de un(a) \u003cstrong\u003eAsesor(a) de Ventas\u003c/strong\u003e, con orientación a resultados y sólidas habilidades comerciales, para brindar asesoramiento a nuestros clientes en soluciones y productos de acabados de interiores. El candidato ideal será proactivo y tendrá la capacidad de identificar las necesidades del cliente para ofrecer las mejores alternativas.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eResponsabilidades Principales\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eElaboración y envío de cotizaciones comerciales.\u003c/li\u003e \u003cli\u003eAtención y asesoramiento a clientes nuevos y actuales.\u003c/li\u003e \u003cli\u003eSeguimiento de cotizaciones y oportunidades comerciales hasta el cierre de la venta.\u003c/li\u003e \u003cli\u003eAsesoramiento técnico y comercial sobre productos, materiales y soluciones de acabados de interiores.\u003c/li\u003e \u003cli\u003eOtras funciones relacionadas con el puesto asignadas por el jefe inmediato.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003eRequisitos\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eEstudios técnicos o universitarios en curso o culminados en Arquitectura, Diseño de Interiores, Diseño de Espacios, Administración o carreras afines.\u003c/li\u003e \u003cli\u003eExperiencia mínima de \u0026#x36; meses en ventas.\u003c/li\u003e \u003cli\u003eExperiencia en el rubro de construcción, acabados de interiores o afines (deseable).\u003c/li\u003e \u003cli\u003eManejo de Microsoft Office a nivel básico.\u003c/li\u003e \u003cli\u003eHabilidades de negociación y atención al cliente.\u003c/li\u003e\u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "Mínimo 6 años",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "04/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
