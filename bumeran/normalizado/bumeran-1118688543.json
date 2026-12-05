@@ -1,0 +1,75 @@
+{
+    "id":  "bumeran-1118688543",
+    "clave":  "id:1118688543",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/vinilero-con-experiencia-en-letreros-led-y-material-publicitario-mad-producciones-s.a.c.-1118688543.html",
+                   "capturadoEn":  "2026-12-05T09:03:06+00:00"
+               },
+    "titulo":  "Vinilero con Experiencia en Letreros LED y Material Publicitario",
+    "empresa":  "MAD PRODUCCIONES S.A.C.",
+    "ubicacion":  "Lima - Chorrillos",
+    "ciudad":  "Chorrillos",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1000,
+                    "max":  2000,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,000 - S/ 2,000",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Vinilero con Experiencia en Letreros LED y Material Publicitario Resumen del Puesto Buscamos un profesional con experiencia en la instalación y montaje de viniles, así como en el manejo de pantallas y módulos LED. El candidato ideal poseerá habilidades en la preparación y acabado de material publicitario, demostrando responsabilidad y capacidad para trabajar en equipo. Responsabilidades Instalación y pegado de viniles en diversas superficies y estructuras publicitarias. Instalación y configuración de pantallas y módulos LED para eventos y activaciones. Armado, montaje e instalación de material publicitario diverso. Manejo de herramientas y aplicación de acabados para asegurar la calidad del trabajo. Colaboración en el montaje y desmontaje de elementos publicitarios. Cumplimiento de la programación de proyectos y activaciones. Requisitos Experiencia comprobable en instalación y pegado de viniles. Conocimiento y experiencia en el manejo de pantallas y módulos LED. Experiencia en armado, montaje e instalación de material publicitario. Habilidad en el manejo de herramientas y aplicación de acabados. Demostrar responsabilidad, puntualidad y capacidad para el trabajo en equipo. Disponibilidad para realizar trabajos según la programación de proyectos y activaciones.",
+    "requisitos":  [
+                       "Experiencia comprobable en instalación y pegado de viniles",
+                       "Conocimiento y experiencia en el manejo de pantallas y módulos LED",
+                       "Experiencia en armado, montaje e instalación de material publicitario",
+                       "Habilidad en el manejo de herramientas y aplicación de acabados",
+                       "Demostrar responsabilidad, puntualidad y capacidad para el trabajo en equipo",
+                       "Disponibilidad para realizar trabajos según la programación de proyectos y activaciones"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-12-03",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/vinilero-con-experiencia-en-letreros-led-y-material-publicitario-mad-producciones-s.a.c.-1118688543.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/vinilero-con-experiencia-en-letreros-led-y-material-publicitario-mad-producciones-s.a.c.-1118688543.html",
+    "descripcion_html":  "\u003cb\u003eVinilero con Experiencia en Letreros LED y Material Publicitario\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eBuscamos un profesional con experiencia en la instalación y montaje de viniles, así como en el manejo de pantallas y módulos LED. El candidato ideal poseerá habilidades en la preparación y acabado de material publicitario, demostrando responsabilidad y capacidad para trabajar en equipo.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003eInstalación y pegado de viniles en diversas superficies y estructuras publicitarias.\u003c/li\u003e \u003cli\u003eInstalación y configuración de pantallas y módulos LED para eventos y activaciones.\u003c/li\u003e \u003cli\u003eArmado, montaje e instalación de material publicitario diverso.\u003c/li\u003e \u003cli\u003eManejo de herramientas y aplicación de acabados para asegurar la calidad del trabajo.\u003c/li\u003e \u003cli\u003eColaboración en el montaje y desmontaje de elementos publicitarios.\u003c/li\u003e \u003cli\u003eCumplimiento de la programación de proyectos y activaciones.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eExperiencia comprobable en instalación y pegado de viniles.\u003c/li\u003e \u003cli\u003eConocimiento y experiencia en el manejo de pantallas y módulos LED.\u003c/li\u003e \u003cli\u003eExperiencia en armado, montaje e instalación de material publicitario.\u003c/li\u003e \u003cli\u003eHabilidad en el manejo de herramientas y aplicación de acabados.\u003c/li\u003e \u003cli\u003eDemostrar responsabilidad, puntualidad y capacidad para el trabajo en equipo.\u003c/li\u003e \u003cli\u003eDisponibilidad para realizar trabajos según la programación de proyectos y activaciones.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "03/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
