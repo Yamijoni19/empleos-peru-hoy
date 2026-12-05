@@ -1,0 +1,77 @@
+{
+    "id":  "bumeran-1118688547",
+    "clave":  "id:1118688547",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/asistente-de-cocina-inversiones-skape-s.a.c-1118688547.html",
+                   "capturadoEn":  "2026-12-05T00:58:07+00:00"
+               },
+    "titulo":  "Asistente de Cocina",
+    "empresa":  "Inversiones SKAPE S.A.C",
+    "ubicacion":  "Lima",
+    "ciudad":  "Lima",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  1300,
+                    "max":  1301,
+                    "moneda":  "PEN",
+                    "especificado":  true,
+                    "texto_original":  "S/ 1,300 - S/ 1,301",
+                    "fuente_salario":  "rango"
+                },
+    "descripcion":  "Asistente de Cocina Resumen del Puesto Buscamos un(a) Asistente de Cocina con experiencia y vocación por el servicio para unirse a nuestro equipo. El candidato ideal tendrá entusiasmo y ganas de desarrollarse en el ámbito culinario. Responsabilidades Colaborar en la preparación de alimentos y platos. Mantener la limpieza y organización del área de trabajo. Asistir en la creación de nuevas propuestas culinarias en coordinación con el equipo. Asegurar el cumplimiento de estándares de calidad e higiene. Trabajar de manera eficiente y coordinada con el resto del personal de cocina. Requisitos Formación en Gastronomía o afines (egresado o estudiante de últimos ciclos). Experiencia previa en cocina profesional, preferentemente en establecimientos de comida. Conocimientos en técnicas culinarias. Capacidad para trabajar en equipo, demostrando organización y responsabilidad. Disponibilidad para trabajar en horarios rotativos, incluyendo tardes y noches. Beneficios Excelente ambiente de trabajo. Oportunidades de aprendizaje y desarrollo profesional. Compensación acorde al mercado. Alimentos cubiertos durante los turnos de trabajo.",
+    "requisitos":  [
+                       "Formación en Gastronomía o afines (egresado o estudiante de últimos ciclos)",
+                       "Experiencia previa en cocina profesional, preferentemente en establecimientos de comida",
+                       "Conocimientos en técnicas culinarias",
+                       "Capacidad para trabajar en equipo, demostrando organización y responsabilidad",
+                       "Disponibilidad para trabajar en horarios rotativos, incluyendo tardes y noches"
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       "Excelente ambiente de trabajo",
+                       "Oportunidades de aprendizaje y desarrollo profesional",
+                       "Compensación acorde al mercado",
+                       "Alimentos cubiertos durante los turnos de trabajo"
+                   ],
+    "fecha_publicacion":  "2026-12-03",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/asistente-de-cocina-inversiones-skape-s.a.c-1118688547.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/asistente-de-cocina-inversiones-skape-s.a.c-1118688547.html",
+    "descripcion_html":  "\u003cb\u003eAsistente de Cocina\u003c/b\u003e \u003cb\u003eResumen del Puesto\u003c/b\u003e \u003cp\u003eBuscamos un(a) \u003cb\u003eAsistente de Cocina\u003c/b\u003e con experiencia y vocación por el servicio para unirse a nuestro equipo. El candidato ideal tendrá entusiasmo y ganas de desarrollarse en el ámbito culinario.\u003c/p\u003e \u003cb\u003eResponsabilidades\u003c/b\u003e \u003cul\u003e \u003cli\u003eColaborar en la preparación de alimentos y platos.\u003c/li\u003e \u003cli\u003eMantener la limpieza y organización del área de trabajo.\u003c/li\u003e \u003cli\u003eAsistir en la creación de nuevas propuestas culinarias en coordinación con el equipo.\u003c/li\u003e \u003cli\u003eAsegurar el cumplimiento de estándares de calidad e higiene.\u003c/li\u003e \u003cli\u003eTrabajar de manera eficiente y coordinada con el resto del personal de cocina.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eRequisitos\u003c/b\u003e \u003cul\u003e \u003cli\u003eFormación en Gastronomía o afines (egresado o estudiante de últimos ciclos).\u003c/li\u003e \u003cli\u003eExperiencia previa en cocina profesional, preferentemente en establecimientos de comida.\u003c/li\u003e \u003cli\u003eConocimientos en técnicas culinarias.\u003c/li\u003e \u003cli\u003eCapacidad para trabajar en equipo, demostrando organización y responsabilidad.\u003c/li\u003e \u003cli\u003eDisponibilidad para trabajar en horarios rotativos, incluyendo tardes y noches.\u003c/li\u003e \u003c/ul\u003e \u003cb\u003eBeneficios\u003c/b\u003e \u003cul\u003e \u003cli\u003eExcelente ambiente de trabajo.\u003c/li\u003e \u003cli\u003eOportunidades de aprendizaje y desarrollo profesional.\u003c/li\u003e \u003cli\u003eCompensación acorde al mercado.\u003c/li\u003e \u003cli\u003eAlimentos cubiertos durante los turnos de trabajo.\u003c/li\u003e \u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "03/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual",
+                                       "salario"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

@@ -1,0 +1,72 @@
+{
+    "id":  "bumeran-1118688559",
+    "clave":  "id:1118688559",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/soldador-taller-de-lima-ferreyros-sa-1118688559.html",
+                   "capturadoEn":  "2026-12-05T00:57:27+00:00"
+               },
+    "titulo":  "Soldador - Taller de Lima",
+    "empresa":  "FERREYROS SA",
+    "ubicacion":  "Lima - Cercado De Lima",
+    "ciudad":  "Cercado De Lima",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "Misión: Realizar el soldeo y/o rellenado de componentes y maquinado de piezas cumpliendo con las normas de calidad, seguridad y los plazos establecidos por la Empresa, con la finalidad de lograr la satisfacción del cliente. Funciones: Realizar el soldeo y/o rellenado de componentes, siendo responsable de la ejecución de la labor encargada por la supervisión. Registrar cualquier evento que sea clasificable como un producto no conforme. Practicar y fomentar las buenas practicas de orden, mediante la limpieza e inspección del área, equipos y/o herramientas después de su uso. Reportar a su Supervisor de manera inmediata, cualquier irregularidad que se presente en el trabajo. Cumplir con los requisitos legales y otros voluntarios en materia de SSMA aplicables a sus actividades; así como a las normativas, procedimientos e instructivos de FERREYROS; a fin de mantener y mejorar la gestión de SSMA. Asumir otras funciones que le sean asignadas por su jefe inmediato, con el fin de mantener la eficiencia en el área y/o Gerencia Requisitos: Secundaria o Carrera técnica completa. Más de 1 año de experiencias (indispensable que la experiencia sea certificada). Experiencia en Soldeo SMAW (Indispensable) Disponibilidad para trabajar en la sede Industrial.",
+    "requisitos":  [
+                       "Secundaria o Carrera técnica completa",
+                       "Más de 1 año de experiencias (indispensable que la experiencia sea certificada)",
+                       "Experiencia en Soldeo SMAW (Indispensable)",
+                       "Disponibilidad para trabajar en la sede Industrial"
+                   ],
+    "funciones":  [
+                      "que le sean asignadas por su jefe inmediato, con el fin de mantener la eficiencia en el área y/o Gerencia"
+                  ],
+    "beneficios":  [
+                       null
+                   ],
+    "fecha_publicacion":  "2026-12-03",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/soldador-taller-de-lima-ferreyros-sa-1118688559.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/soldador-taller-de-lima-ferreyros-sa-1118688559.html",
+    "descripcion_html":  "\u003cp\u003eMisión: Realizar el soldeo y/o rellenado de componentes y maquinado de piezas cumpliendo con las normas de calidad, seguridad y los plazos establecidos por la Empresa, con la finalidad de lograr la satisfacción del cliente.\u003c/p\u003e\u003cp\u003eFunciones:\u003c/p\u003e\u003col\u003e \u003cli\u003eRealizar el soldeo y/o rellenado de componentes, siendo responsable de la ejecución de la labor encargada por la supervisión.\u003c/li\u003e \u003cli\u003eRegistrar cualquier evento que sea clasificable como un producto no conforme.\u003c/li\u003e \u003cli\u003ePracticar y fomentar las buenas practicas de orden, mediante la limpieza e inspección del área, equipos y/o herramientas después de su uso.\u003c/li\u003e \u003cli\u003eReportar a su Supervisor de manera inmediata, cualquier irregularidad que se presente en el trabajo.\u003c/li\u003e \u003cli\u003eCumplir con los requisitos legales y otros voluntarios en materia de SSMA aplicables a sus actividades; así como a las normativas, procedimientos e instructivos de FERREYROS; a fin de mantener y mejorar la gestión de SSMA.\u003c/li\u003e \u003cli\u003eAsumir otras funciones que le sean asignadas por su jefe inmediato, con el fin de mantener la eficiencia en el área y/o Gerencia\u003c/li\u003e\u003c/ol\u003e\u003cp\u003eRequisitos:\u003c/p\u003e\u003cul\u003e \u003cli\u003eSecundaria o Carrera técnica completa.\u003c/li\u003e \u003cli\u003eMás de 1 año de experiencias (indispensable que la experiencia sea certificada).\u003c/li\u003e \u003cli\u003eExperiencia en Soldeo SMAW (Indispensable)\u003c/li\u003e \u003cli\u003eDisponibilidad para trabajar en la sede Industrial.\u003c/li\u003e\u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "Mínimo 1 año",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "03/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}

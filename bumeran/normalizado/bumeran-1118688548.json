@@ -1,0 +1,70 @@
+{
+    "id":  "bumeran-1118688548",
+    "clave":  "id:1118688548",
+    "sector":  "privado",
+    "fuente":  {
+                   "id":  "bumeran",
+                   "nombre":  "Bumeran Peru",
+                   "urlOrigen":  "https://www.bumeran.com.pe/empleos/analista-de-procura--edificaciones-waki-runa-sac-1118688548.html",
+                   "capturadoEn":  "2026-12-05T00:58:04+00:00"
+               },
+    "titulo":  "ANALISTA DE PROCURA – EDIFICACIONES",
+    "empresa":  "Waki Runa SAC",
+    "ubicacion":  "Lima",
+    "ciudad":  "Lima",
+    "region":  "Lima",
+    "modalidad":  "Presencial",
+    "contrato":  "FULL_TIME",
+    "salario":  {
+                    "min":  null,
+                    "max":  null,
+                    "moneda":  "PEN",
+                    "especificado":  false,
+                    "texto_original":  "No especificado",
+                    "fuente_salario":  ""
+                },
+    "descripcion":  "Por encargo de nuestro cliente, importante empresa del sector construcción, nos encontramos en la búsqueda de un ANALISTA DE PROCURA , con experiencia en gestión de compras y contratación de servicios para proyectos de construcción, negociación con proveedores y subcontratistas, así como manejo de herramientas de análisis de datos e inteligencia artificial. ¿Qué buscamos de ti? Bachiller en Ingeniería Civil, Ingeniería Industrial o carreras afines. Experiencia mínima de 3 años en Procura, Compras, Logística o Contrataciones, dentro del sector construcción. Manejo de Microsoft Excel a nivel intermedio o avanzado. Manejo de S10 y SAP a nivel intermedio. Conocimientos de Power BI. Manejo de herramientas de análisis de datos e inteligencia artificial (IA). ¿Cuáles serán tus retos? Ejecutar procesos de licitación y consultas de mercado. Negociar precios, plazos, condiciones comerciales y garantías con proveedores y subcontratistas. Gestionar adjudicaciones y emisión de órdenes de compra (OC) y órdenes de servicio (OS). Realizar seguimiento al Plan de Procura, identificando posibles desviaciones y restricciones. Elaborar reportes de gestión, indicadores de desempeño y seguimiento de ahorros. Promover la digitalización, automatización y mejora continua de los procesos de procura. Beneficios Ingreso a planilla con todos los beneficios de ley. EPS cubierta al 85%.",
+    "requisitos":  [
+                       null
+                   ],
+    "funciones":  [
+                      null
+                  ],
+    "beneficios":  [
+                       "de ley",
+                       "EPS cubierta al 85%"
+                   ],
+    "fecha_publicacion":  "2026-12-03",
+    "fecha_cierre":  "",
+    "url":  "https://www.bumeran.com.pe/empleos/analista-de-procura--edificaciones-waki-runa-sac-1118688548.html",
+    "url_postulacion":  "https://www.bumeran.com.pe/empleos/analista-de-procura--edificaciones-waki-runa-sac-1118688548.html",
+    "descripcion_html":  "\u003cp\u003ePor encargo de nuestro cliente, importante empresa del sector construcción, nos encontramos en la búsqueda de un \u003cstrong\u003eANALISTA DE PROCURA\u003c/strong\u003e, con experiencia en gestión de compras y contratación de servicios para proyectos de construcción, negociación con proveedores y subcontratistas, así como manejo de herramientas de análisis de datos e inteligencia artificial.\u003cbr /\u003e\u003cbr /\u003e\u003cstrong\u003e ¿Qué buscamos de ti?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eBachiller en Ingeniería Civil, Ingeniería Industrial o carreras afines.\u003c/li\u003e \u003cli\u003eExperiencia mínima de 3 años en Procura, Compras, Logística o Contrataciones, dentro del sector construcción.\u003c/li\u003e \u003cli\u003eManejo de Microsoft Excel a nivel intermedio o avanzado.\u003c/li\u003e \u003cli\u003eManejo de S10 y SAP a nivel intermedio.\u003c/li\u003e \u003cli\u003eConocimientos de Power BI.\u003c/li\u003e \u003cli\u003eManejo de herramientas de análisis de datos e inteligencia artificial (IA).\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003e¿Cuáles serán tus retos?\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eEjecutar procesos de licitación y consultas de mercado.\u003c/li\u003e \u003cli\u003eNegociar precios, plazos, condiciones comerciales y garantías con proveedores y subcontratistas.\u003c/li\u003e \u003cli\u003eGestionar adjudicaciones y emisión de órdenes de compra (OC) y órdenes de servicio (OS).\u003c/li\u003e \u003cli\u003eRealizar seguimiento al Plan de Procura, identificando posibles desviaciones y restricciones.\u003c/li\u003e \u003cli\u003eElaborar reportes de gestión, indicadores de desempeño y seguimiento de ahorros.\u003c/li\u003e \u003cli\u003ePromover la digitalización, automatización y mejora continua de los procesos de procura.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003eBeneficios\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e \u003cli\u003eIngreso a planilla con todos los beneficios de ley.\u003c/li\u003e \u003cli\u003eEPS cubierta al 85%.\u003c/li\u003e\u003c/ul\u003e",
+    "area":  "",
+    "jornada":  "",
+    "nivel":  "",
+    "vacantes":  "",
+    "turno":  "",
+    "horario":  "",
+    "experiencia":  "Mínimo 3 años",
+    "estudios":  "",
+    "herramientas":  "",
+    "publicado_el":  "03/12/2026",
+    "validacion":  {
+                       "estado":  "VALIDADA",
+                       "senales":  [
+                                       "titulo+empresa+contenido",
+                                       "puesto/titulo",
+                                       "empresa",
+                                       "descripcion/funciones",
+                                       "requisitos",
+                                       "funciones",
+                                       "ubicacion",
+                                       "modalidad",
+                                       "fecha",
+                                       "url individual"
+                                   ],
+                       "motivos":  [
+
+                                   ]
+                   }
+}
